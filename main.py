@@ -1,5 +1,5 @@
 def foo():
-    print('Hey!')
+    pass
 
 
 def exemple():
@@ -7,4 +7,4 @@ def exemple():
 
 
 def bar():
-    pass
+    print('Hey!')
