@@ -4,3 +4,7 @@ def foo():
 
 def exemple():
     pass
+
+
+def bar():
+    print('Hey!!')
